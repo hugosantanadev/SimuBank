@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: simubank
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+simulador:
+  saldo-inicial: 10000.00
