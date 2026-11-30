@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: simulador
+      POSTGRES_USER: simulador
+      POSTGRES_PASSWORD: simulador
+
+    ports:
+    - "5433:5432"
