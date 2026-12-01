@@ -6,5 +6,10 @@ services:
       POSTGRES_USER: simulador
       POSTGRES_PASSWORD: simulador
 
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U simulador -d simulador" ]
+      interval: 5s
+      timeout: 5s
+      retries: 10
     ports:
     - "5433:5432"
